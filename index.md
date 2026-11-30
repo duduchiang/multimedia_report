@@ -1,49 +1,60 @@
-
 ---
 layout: default
 title: Multimedia Transformation and Processing
 ---
 
-# Multimedia Transformation and Processing
-
-Introduction to Multimedia Communications
-
-Topic 3 — Final Group Project
-
----
-
 ## About This Learning Hub
 
-This website introduces how digital multimedia
-is represented, transformed, and processed efficiently.
+This learning hub introduces how digital multimedia is represented, transformed, and processed efficiently.
+
+The website covers six major topics related to multimedia transformation and processing.
 
 ## Learning Objectives
 
 - Understand digital multimedia representation.
 - Explain common image transformation techniques.
 - Understand frequency-domain and color-space transformations.
-- Explore efficient multimedia processing methods.
+- Compare different multimedia processing methods.
+- Explore efficient multimedia processing techniques.
 
 ---
 
 ## Learning Map
 
-### 1. Digital Multimedia Representation
+### 01. Digital Multimedia Representation
+
+Sampling, quantization, resolution, and bit depth.
+
 [Student 1 — View Page](digital-representation.html)
 
-### 2. Image Resizing and Interpolation
+### 02. Image Resizing and Interpolation
+
+Nearest neighbor, bilinear, bicubic, and Lanczos interpolation.
+
 [Student 2 — View Page](image-interpolation.html)
 
-### 3. Geometric Image Transformations
+### 03. Geometric Image Transformations
+
+Translation, rotation, scaling, affine and perspective transformations.
+
 [Student 3 — View Page](geometric-transformations.html)
 
-### 4. Frequency-Domain Transformations
+### 04. Frequency-Domain Transformations
+
+DFT, DCT, and DWT.
+
 [Student 4 — View Page](frequency-transformations.html)
 
-### 5. Color-Space Transformations
+### 05. Color-Space Transformations
+
+RGB, grayscale, HSV, and YCbCr.
+
 [Student 5 — View Page](color-transformations.html)
 
-### 6. Efficient Multimedia Processing
+### 06. Efficient Multimedia Processing
+
+Algorithm selection, memory access, CPU and GPU processing.
+
 [Student 6 — View Page](efficient-processing.html)
 
 ---
@@ -54,7 +65,7 @@ is represented, transformed, and processed efficiently.
 |---|---|
 | Student 1 | TBD |
 | Student 2 | TBD |
-| Student 3 | 姜羽芯 YU-HSIN,CHIANG |
+| Student 3 | 姜羽芯(YU-HSIN,CHIANG) |
 | Student 4 | TBD |
 | Student 5 | TBD |
 | Student 6 | TBD |
