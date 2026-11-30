@@ -1,8 +1,10 @@
 # Digital Multimedia Representation
 
-**Student 1**
+**Assigned Section:** Student 1
 
 **Name:** TBD
+
+**Additional Responsibility:** Student 5 — Color-Space Transformations
 
 [Back to Homepage](./)
 
