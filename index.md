@@ -61,14 +61,13 @@ Algorithm selection, memory access, CPU and GPU processing.
 
 ## Team Members
 
-| Student | Name |
-|---|---|
-| Student 1 | TBD |
-| Student 2 | TBD |
-| Student 3 | 姜羽芯(YU-HSIN,CHIANG) |
-| Student 4 | TBD |
-| Student 5 | TBD |
-| Student 6 | TBD |
+| Member | Name | Assigned Sections |
+|---|---|---|
+| Student 1 & 5 | TBD | Digital Multimedia Representation and Color-Space Transformations |
+| Student 2 | TBD | Image Resizing and Interpolation |
+| Student 3 | 姜羽芯 YU-HSIN, CHIANG | Geometric Image Transformations |
+| Student 4 | TBD | Frequency-Domain Transformations |
+| Student 6 | TBD | Efficient Multimedia Processing |
 
 ---
 
