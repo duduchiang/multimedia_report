@@ -1,0 +1,13 @@
+
+title: Multimedia Transformation and Processing
+description: Introduction to Multimedia Communications | Topic 3
+theme: jekyll-theme-cayman
+show_downloads: false
+
+markdown: kramdown
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
