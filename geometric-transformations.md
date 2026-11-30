@@ -1,21 +1,184 @@
-# 3. Geometric Image Transformations（幾何影像轉換）
+---
+layout: default
+title: Geometric Image Transformations
+---
 
-## 幾何轉換類型：平移、旋轉、縮放、仿射與透視
-幾何影像轉換透過座標映射改變影像中像素的位置、方向或尺度。基礎操作包含平移（Translation）、旋轉（Rotation）與縮放（Scaling）；將線性變換與平移整合成齊次座標矩陣後，可分為仿射轉換（Affine Transform）與透視轉換（Perspective Transform）。仿射轉換（2×3 矩陣，6 個自由度）保留平行線與直線性，適合平面變形與平行投影；透視轉換（3×3 矩陣，8 個自由度）能模擬相機視角與景深造成的遠近變化，保留直線但未必保留平行線
+# 03. Geometric Image Transformations
 
-## 座標映射與重採樣
-在幾何轉換中，若從來源座標 $(x, y)$ 直接做正向映射（Forward Mapping）推算目標座標 $(x', y')$，容易因整數取捨或放大而產生空白像素（holes）或分布不均。因此實務上常採反向映射（Inverse Mapping），由目標座標反推回來源座標取值，再結合重採樣（Resampling）計算像素值
+**Topic 3 — Multimedia Transformation and Processing**
 
-## 與其他章節的關聯
-反向映射找到非整數來源座標後，需要透過插值計算像素強度，這與 **Interpolation** 緊密相關；而整張影像的座標矩陣計算與記憶體存取模式，則直接影響 **Efficient Processing** 的效能表現。
+**Page Owner:** Student 3
 
-## 座標轉換示意圖（Week 2 初稿）
-![座標轉換示意圖初稿](coord-transform-v1.png)
-*圖說：由本人繪製之座標轉換概念示意圖，呈現來源座標、轉換矩陣、反向映射與重採樣概念。*
+**Name:** 姜羽芯 YU-HSIN, CHIANG
 
-## 精選外部資源與標註（至少 5 項，含至少 1 個權威主要文獻）
-1. **(a) 完整標題與作者／機構：**
-   **(b) 資源類型與年份：**
-   **(c) 有效 DOI 或 URL：**
-   **(d) 支撐的具體概念：**
-   **(e) 學習者點開它的理由：**
+**Student ID:** 1140352
+
+[Back to Homepage](./)
+
+---
+
+## 1. Introduction
+
+Geometric image transformations modify the spatial coordinates of pixels to change the position, orientation, size, or shape of an image. They are widely used in computer vision, image registration, document correction, and multimedia processing.
+
+## 2. Learning Objectives
+
+- Understand common geometric transformations.
+- Distinguish affine and perspective transformations.
+- Explain coordinate mapping and resampling.
+- Understand the relationship between geometric transformations and interpolation.
+
+---
+
+## 3. Fundamental Geometric Transformations
+
+### 3.1 Translation
+
+Translation moves an image horizontally or vertically without changing its shape or orientation.
+
+Coordinate mapping:
+
+- x' = x + tx
+- y' = y + ty
+
+Here, tx and ty represent horizontal and vertical displacement.
+
+### 3.2 Rotation
+
+Rotation changes the orientation of an image around a selected center.
+
+For rotation around the origin in Cartesian coordinates:
+
+- x' = x cos(theta) - y sin(theta)
+- y' = x sin(theta) + y cos(theta)
+
+Rotation preserves distances and angles, although digital resampling may affect image quality.
+
+### 3.3 Scaling
+
+Scaling changes the size of an image.
+
+- x' = sx × x
+- y' = sy × y
+
+Equal scaling factors preserve the aspect ratio, while unequal factors stretch or compress the image.
+
+### 3.4 Affine Transformation
+
+An affine transformation combines linear operations and translation using a 2 × 3 transformation matrix.
+
+It can represent translation, rotation, scaling, and shearing.
+
+Straight lines and parallel relationships are preserved, but angles and lengths may change.
+
+### 3.5 Perspective Transformation
+
+A perspective transformation uses a 3 × 3 homography matrix to represent projective changes between image planes.
+
+It preserves straight lines but does not necessarily preserve parallel lines.
+
+A common application is correcting a document photographed from an oblique angle.
+
+Sources: [1], [2], [3], [5].
+
+---
+
+## 4. Coordinate Mapping and Resampling
+
+### Forward Mapping
+
+Forward mapping calculates the destination coordinates of each source pixel. Rounding and discrete pixel positions may produce gaps or overlapping pixels.
+
+### Inverse Mapping
+
+Inverse mapping determines the corresponding source coordinates for each destination pixel.
+
+This approach avoids the sampling gaps commonly associated with forward mapping.
+
+### Resampling
+
+Mapped coordinates may fall between existing pixels. Interpolation estimates pixel values at these non-integer positions.
+
+Common methods include nearest-neighbor, bilinear, and bicubic interpolation.
+
+Sources: [1], [3], [4].
+
+---
+
+## 5. Coordinate Transformation Diagram
+
+The planned illustration will explain the relationship between source coordinates, transformation matrices, inverse mapping, interpolation, and output images.
+
+*Student-created illustration: to be added.*
+
+---
+
+## 6. Connections to Other Topics
+
+### Image Resizing and Interpolation
+
+Geometric transformations often produce non-integer source coordinates. Interpolation determines the corresponding output pixel values.
+
+[Learn more about Image Resizing and Interpolation](image-interpolation.html)
+
+### Efficient Multimedia Processing
+
+Transformation calculations, interpolation complexity, and memory access affect image-processing performance.
+
+[Learn more about Efficient Multimedia Processing](efficient-processing.html)
+
+---
+
+## 7. Annotated References
+
+### [1] Computer Vision: Algorithms and Applications
+
+- **Author:** Richard Szeliski
+- **Type:** Academic textbook, 2nd edition, 2022
+- **URL:** [Official book website](https://szeliski.org/Book/)
+- **Concept supported:** Geometric transformations, coordinate systems, and image alignment.
+- **Why read it:** Provides the mathematical foundations needed to understand geometric image transformations.
+
+### [2] Geometric Transformations of Images
+
+- **Organization:** OpenCV
+- **Type:** Official technical tutorial, OpenCV 4.x
+- **URL:** [OpenCV Tutorial](https://docs.opencv.org/4.x/da/d6e/tutorial_py_geometric_transformations.html)
+- **Concept supported:** Translation, rotation, scaling, affine transformation, and perspective transformation.
+- **Why read it:** Provides practical explanations and visual examples of common transformation operations.
+
+### [3] Geometric Image Transformations
+
+- **Organization:** OpenCV
+- **Type:** Official API documentation, OpenCV 4.x
+- **URL:** [OpenCV Technical Documentation](https://docs.opencv.org/4.x/da/d54/group__imgproc__transform.html)
+- **Concept supported:** Inverse mapping, interpolation, remapping, and image warping.
+- **Why read it:** Explains how geometric transformations are implemented in an established image-processing library.
+
+### [4] skimage.transform
+
+- **Organization:** scikit-image
+- **Type:** Official software documentation
+- **URL:** [scikit-image Documentation](https://scikit-image.org/docs/stable/api/skimage.transform.html)
+- **Concept supported:** Transformation models, coordinate mapping, and image resampling.
+- **Why read it:** Helps learners understand different transformation models and their practical implementations.
+
+### [5] Basic Concepts of the Homography Explained with Code
+
+- **Organization:** OpenCV
+- **Type:** Official technical tutorial, OpenCV 4.x
+- **URL:** [OpenCV Homography Tutorial](https://docs.opencv.org/4.x/d9/dab/tutorial_homography.html)
+- **Concept supported:** Homography, perspective transformation, and image alignment.
+- **Why read it:** Demonstrates how projective transformations relate to practical computer vision applications.
+
+---
+
+## 8. AI and Source Use
+
+ChatGPT was used to assist with content organization, technical explanations, English drafting, and diagram planning.
+
+Technical claims and references will be reviewed against the original sources before final submission.
+
+---
+
+[Back to Homepage](./)
