@@ -65,7 +65,7 @@ Algorithm selection, memory access, CPU and GPU processing.
 |---|---|---|
 | Student 1 & 5 | TBD | Digital Multimedia Representation and Color-Space Transformations |
 | Student 2 | TBD | Image Resizing and Interpolation |
-| Student 3 | 姜羽芯<br>YU-HSIN,&nbsp;CHIANG | Geometric Image Transformations |
+| Student 3 | 姜羽芯<br><span style="white-space: nowrap;">YU-HSIN, CHIANG</span> | Geometric Image Transformations |
 | Student 4 | TBD | Frequency-Domain Transformations |
 | Student 6 | TBD | Efficient Multimedia Processing |
 
