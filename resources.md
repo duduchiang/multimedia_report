@@ -27,7 +27,37 @@ References coming soon.
 
 **Responsible Member:** Student 3
 
-References coming soon.
+### Reference 1
+
+- **Title:** Computer Vision: Algorithms and Applications, 2nd Edition
+- **Author or Organization:** Richard Szeliski
+- **Source Type:** Academic Textbook
+- **URL:** https://szeliski.org/Book/
+- **Summary and Relevance:** This textbook provides the mathematical foundations of geometric transformations, coordinate systems, and image alignment. It supports the theoretical explanation of geometric image transformations.
+
+### Reference 2
+
+- **Title:** Geometric Transformations of Images
+- **Author or Organization:** OpenCV
+- **Source Type:** Official Technical Tutorial
+- **URL:** https://docs.opencv.org/4.x/da/d6e/tutorial_py_geometric_transformations.html
+- **Summary and Relevance:** This tutorial explains translation, rotation, scaling, affine transformation, and perspective transformation through practical examples. It helps connect mathematical concepts with image processing applications.
+
+### Reference 3
+
+- **Title:** Geometric Image Transformations
+- **Author or Organization:** OpenCV
+- **Source Type:** Official API Documentation
+- **URL:** https://docs.opencv.org/4.x/da/d54/group__imgproc__transform.html
+- **Summary and Relevance:** This documentation explains inverse mapping, interpolation, remapping, and image warping. It supports the discussion of coordinate mapping and output pixel generation.
+
+### Reference 4
+
+- **Title:** skimage.transform
+- **Author or Organization:** scikit-image
+- **Source Type:** Official API Documentation
+- **URL:** https://scikit-image.org/docs/stable/api/skimage.transform.html
+- **Summary and Relevance:** This documentation introduces geometric transformation models, coordinate mapping, and image resampling. It provides additional technical support for understanding geometric image processing.
 
 ---
 
