@@ -39,7 +39,7 @@ Our team consists of five members responsible for six technical topics.
 |---|---|
 | Student 1 & 5 | To be updated |
 | Student 2 | To be updated |
-| Student 3 | In progress |
+| Student 3 | Developed the technical content for Geometric Image Transformations, explained five transformation methods and coordinate mapping, collected and annotated four references, created an original coordinate transformation diagram using Microsoft PowerPoint, and integrated the diagram into the published report. |
 | Student 4 | To be updated |
 | Student 6 | To be updated |
 
@@ -57,6 +57,9 @@ Our team consists of five members responsible for six technical topics.
 - Organized the team responsibilities.
 - Created the shared resource library.
 - Established the team contribution record.
+- Created dedicated image folders for all six technical topics.
+- Updated the shared resource library with four annotated references for Geometric Image Transformations.
+- Verified successful GitHub Pages deployment and the correct display of the published geometric transformation diagram.
 
 ---
 
