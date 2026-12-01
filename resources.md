@@ -59,6 +59,14 @@ References coming soon.
 - **URL:** https://scikit-image.org/docs/stable/api/skimage.transform.html
 - **Summary and Relevance:** This documentation introduces geometric transformation models, coordinate mapping, and image resampling. It provides additional technical support for understanding geometric image processing.
 
+### Reference 5
+
+- **Title:** Basic Concepts of the Homography Explained with Code
+- **Author or Organization:** OpenCV
+- **Source Type:** Official Technical Tutorial
+- **URL:** https://docs.opencv.org/4.x/d9/dab/tutorial_homography.html
+- **Summary and Relevance:** This tutorial explains homography, perspective transformation, and image alignment. It demonstrates how projective transformations are applied in practical computer vision applications.
+
 ---
 
 ## 4. Frequency-Domain Transformations
