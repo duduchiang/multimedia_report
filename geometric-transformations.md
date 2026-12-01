@@ -107,9 +107,13 @@ Sources: [1], [3], [4].
 
 ## 5. Coordinate Transformation Diagram
 
-The planned illustration will explain the relationship between source coordinates, transformation matrices, inverse mapping, interpolation, and output images.
+The following diagram illustrates how geometric transformations change the position, orientation, size, and shape of an original image. The dashed outlines represent the original image, while the green shapes represent the transformed results.
 
-*Student-created illustration: to be added.*
+![Geometric Image Transformations](images/geometric-transformations/coordinate-transformation.png)
+
+*Figure 1. Coordinate transformation examples illustrating translation, rotation, scaling, affine transformation, and perspective transformation.*
+
+*Source: Original diagram created by Student 3 using Microsoft PowerPoint.*
 
 ---
 
